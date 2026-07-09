@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IT Asset Manager</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f7fa;
+      color: #1f2933;
+    }
+    body {
+      margin: 0;
+    }
+    main {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 32px;
+    }
+    p {
+      line-height: 1.5;
+      color: #4b5563;
+    }
+    section {
+      background: #fff;
+      border: 1px solid #dce3ea;
+      border-radius: 8px;
+      padding: 22px;
+      margin-top: 18px;
+    }
+    code, pre {
+      font-family: Consolas, Monaco, monospace;
+    }
+    pre {
+      white-space: pre-wrap;
+      background: #111827;
+      color: #f9fafb;
+      border-radius: 8px;
+      padding: 16px;
+      overflow-x: auto;
+    }
+    .ok {
+      display: inline-block;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: #dcfce7;
+      color: #166534;
+      font-weight: 700;
+      font-size: 13px;
+    }
+    ol {
+      padding-left: 20px;
+    }
+    li {
+      margin: 8px 0;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="ok">IT Asset Manager Live</span>
+    <h1>Windows Asset Scanner</h1>
+    <p>
+      Use this page on each lab PC or laptop to install and run the local Windows scanner.
+      The browser page itself cannot read BIOS, serial number, installed software, RAM, or disk details;
+      the local PowerShell/Python agent does that and uploads to the Google Sheet.
+    </p>
+
+    <section>
+      <h2>Run On A PC</h2>
+      <p>Open Windows PowerShell on the target PC and run:</p>
+      <pre>iwr "https://funny-vacherin-137250.netlify.app/install_agent.ps1" -OutFile "$env:TEMP\install_agent.ps1"
+powershell -ExecutionPolicy Bypass -File "$env:TEMP\install_agent.ps1"</pre>
+    </section>
+
+    <section>
+      <h2>What It Does</h2>
+      <ol>
+        <li>Downloads the ITAssetManager code from your GitHub repository.</li>
+        <li>Installs it to <code>C:\ITAssetManager</code>.</li>
+        <li>Creates a Python virtual environment.</li>
+        <li>Runs the Windows asset scan.</li>
+        <li>Uploads the result to your Google Sheet through Apps Script.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Before Using This Page</h2>
+      <p>
+        Edit <code>public/install_agent.ps1</code> and set <code>$ZipUrl</code> to your real GitHub ZIP URL.
+        After pushing to GitHub, redeploy the Netlify site.
+      </p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,9 @@
+.venv/
+output/
+logs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.tmp/
+pytest-cache-files-*/
+config/user_profile.json
