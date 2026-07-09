@@ -1,0 +1,392 @@
+{
+  "asset_type": "Windows Desktop",
+  "user": {
+    "name": "Jwala Yadav",
+    "contact": "8484093038",
+    "email": "jwala.y@yaho..com",
+    "department": "IT"
+  },
+  "hardware": {
+    "manufacturer": "LENOVO",
+    "model": "11SES02200",
+    "serial_number": "PG03F4W0",
+    "device_uuid": "DFBC9300-3565-11ED-9CE5-7C7A3E033500",
+    "device_id": "51165c54a94a2cf105e60d43d2d621eaa991f4e5cd6ef7863691434677f5fe08",
+    "system_type": "x64-based PC"
+  },
+  "cpu": {
+    "name": "12th Gen Intel(R) Core(TM) i5-12400",
+    "manufacturer": "GenuineIntel",
+    "cores": 6,
+    "threads": 12,
+    "frequency_mhz": 2500,
+    "frequency_source": "Win32_Processor MaxClockSpeed"
+  },
+  "memory": {
+    "ram_gb": "7.68",
+    "available_ram_gb": "1.63",
+    "used_ram_gb": "6.05"
+  },
+  "storage": {
+    "physical_disks": [
+      {
+        "disk_number": "1",
+        "model": "SKHynix_HFS256GDE9X081N",
+        "media_type": "SSD",
+        "bus_type": "NVMe",
+        "classification": "NVMe",
+        "capacity_gb": "238.47"
+      },
+      {
+        "disk_number": "0",
+        "model": "WDC WD5000AAKX-75U6AA0",
+        "media_type": "HDD",
+        "bus_type": "SATA",
+        "classification": "HDD",
+        "capacity_gb": "465.76"
+      }
+    ],
+    "volumes": [
+      {
+        "drive_letter": "D:",
+        "file_system": "NTFS",
+        "total_gb": "465.76",
+        "used_gb": "179.33",
+        "free_gb": "286.42"
+      },
+      {
+        "drive_letter": "C:",
+        "file_system": "NTFS",
+        "total_gb": "237.36",
+        "used_gb": "150.39",
+        "free_gb": "86.97"
+      }
+    ]
+  },
+  "gpu": [
+    {
+      "name": "Intel(R) UHD Graphics 730",
+      "memory_mb": "2048",
+      "driver_version": "32.0.101.7079",
+      "video_processor": "Intel(R) UHD Graphics Family"
+    }
+  ],
+  "network": {
+    "adapters": [
+      {
+        "name": "Ethernet",
+        "description": "Intel(R) Ethernet Connection (17) I219-V",
+        "mac": "E0:BE:03:73:10:28",
+        "status": "Up",
+        "type": "Ethernet",
+        "virtual": false
+      }
+    ],
+    "wifi_mac": "Not Available",
+    "lan_mac": "E0:BE:03:73:10:28",
+    "ip_address": "Not Available",
+    "hostname": "SKC"
+  },
+  "operating_system": {
+    "edition": "Microsoft Windows 11 Pro",
+    "version": "25H2",
+    "build_number": "26200",
+    "install_date": "/Date(1771594070000)/",
+    "last_boot": "/Date(1783597621500)/",
+    "system_type": "64-bit, AMD64-based processor"
+  },
+  "bios": {
+    "vendor": "LENOVO",
+    "version": "M42KT3AA",
+    "release_date": "2022-05-23",
+    "release_date_raw": "/Date(1653264000000)/",
+    "serial_number": "PG03F4W0"
+  },
+  "motherboard": {
+    "serial_number": "Not Available",
+    "manufacturer": "LENOVO",
+    "product": "3740",
+    "version": "NOK"
+  },
+  "battery": {
+    "percentage": "N/A",
+    "health": "N/A",
+    "charging_status": "N/A",
+    "details": []
+  },
+  "displays": [
+    {
+      "display": 1,
+      "name": "Intel(R) UHD Graphics 730",
+      "resolution": "1366x768"
+    }
+  ],
+  "security": {
+    "defender": {
+      "AntivirusEnabled": true,
+      "RealTimeProtectionEnabled": true,
+      "AntivirusSignatureAge": 0,
+      "AntispywareEnabled": true,
+      "AntispywareSignatureAge": 0
+    },
+    "firewall": [
+      {
+        "Name": "Domain",
+        "Enabled": 1
+      },
+      {
+        "Name": "Private",
+        "Enabled": 1
+      },
+      {
+        "Name": "Public",
+        "Enabled": 1
+      }
+    ]
+  },
+  "installed_software": [
+    {
+      "name": "7-Zip 26.01 (x64)",
+      "version": "26.01",
+      "publisher": "Igor Pavlov",
+      "install_date": "Not Available"
+    },
+    {
+      "name": "Adobe Acrobat (64-bit)",
+      "version": "26.001.21691",
+      "publisher": "Adobe",
+      "install_date": "2026-06-26"
+    },
+    {
+      "name": "Adobe Refresh Manager",
+      "version": "1.8.0",
+      "publisher": "Adobe Systems Incorporated",
+      "install_date": "2026-02-13"
+    },
+    {
+      "name": "Antigravity (User)",
+      "version": "1.14.2",
+      "publisher": "Google",
+      "install_date": "2026-01-22"
+    },
+    {
+      "name": "Canva",
+      "version": "1.122.0",
+      "publisher": "Canva Pty Ltd",
+      "install_date": "Not Available"
+    },
+    {
+      "name": "CapCut",
+      "version": "8.9.1.3802",
+      "publisher": "Bytedance Pte. Ltd.",
+      "install_date": "Not Available"
+    },
+    {
+      "name": "Flixmate",
+      "version": "1.3.0",
+      "publisher": "Flixmate",
+      "install_date": "2025-12-19"
+    },
+    {
+      "name": "Google Chrome",
+      "version": "149.0.7827.197",
+      "publisher": "Google LLC",
+      "install_date": "2026-06-27"
+    },
+    {
+      "name": "Java 8 Update 401 (64-bit)",
+      "version": "8.0.4010.10",
+      "publisher": "Oracle Corporation",
+      "install_date": "2026-04-12"
+    },
+    {
+      "name": "Java Auto Updater",
+      "version": "2.8.401.10",
+      "publisher": "Oracle Corporation",
+      "install_date": "2026-04-12"
+    },
+    {
+      "name": "Kyocera Product Library",
+      "version": "5.0.3128",
+      "publisher": "KYOCERA Document Solutions Inc.",
+      "install_date": "Not Available"
+    },
+    {
+      "name": "KYOCERA Quick Scan",
+      "version": "2.1.0608",
+      "publisher": "KYOCERA Document Solutions Inc.",
+      "install_date": "Not Available"
+    },
+    {
+      "name": "Kyocera TWAIN Driver",
+      "version": "3.0.1421",
+      "publisher": "KYOCERA Document Solutions Inc.",
+      "install_date": "Not Available"
+    },
+    {
+      "name": "LocalSend version 1.17.0",
+      "version": "1.17.0",
+      "publisher": "Tien Do Nam",
+      "install_date": "2025-12-16"
+    },
+    {
+      "name": "Microsoft .NET Host - 6.0.27 (x86)",
+      "version": "48.108.8828",
+      "publisher": "Microsoft Corporation",
+      "install_date": "2026-02-18"
+    },
+    {
+      "name": "Microsoft .NET Host FX Resolver - 6.0.27 (x86)",
+      "version": "48.108.8828",
+      "publisher": "Microsoft Corporation",
+      "install_date": "2026-02-18"
+    },
+    {
+      "name": "Microsoft .NET Runtime - 6.0.27 (x86)",
+      "version": "48.108.8828",
+      "publisher": "Microsoft Corporation",
+      "install_date": "2026-02-18"
+    },
+    {
+      "name": "Microsoft 365 - en-gb",
+      "version": "16.0.20131.20112",
+      "publisher": "Microsoft Corporation",
+      "install_date": "Not Available"
+    },
+    {
+      "name": "Microsoft 365 - fr-fr",
+      "version": "16.0.20131.20112",
+      "publisher": "Microsoft Corporation",
+      "install_date": "Not Available"
+    },
+    {
+      "name": "Microsoft Edge",
+      "version": "150.0.4078.48",
+      "publisher": "Microsoft Corporation",
+      "install_date": "2026-07-06"
+    },
+    {
+      "name": "Microsoft Edge WebView2 Runtime",
+      "version": "150.0.4078.48",
+      "publisher": "Microsoft Corporation",
+      "install_date": "2026-07-09"
+    },
+    {
+      "name": "Microsoft OneDrive",
+      "version": "26.113.0614.0004",
+      "publisher": "Microsoft Corporation",
+      "install_date": "Not Available"
+    },
+    {
+      "name": "Microsoft Visual C++ 2015-2022 Redistributable (x86) - 14.44.35211",
+      "version": "14.44.35211.0",
+      "publisher": "Microsoft Corporation",
+      "install_date": "Not Available"
+    },
+    {
+      "name": "Microsoft Visual C++ 2022 X64 Additional Runtime - 14.50.35719",
+      "version": "14.50.35719",
+      "publisher": "Microsoft Corporation",
+      "install_date": "2025-12-16"
+    },
+    {
+      "name": "Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.50.35719",
+      "version": "14.50.35719",
+      "publisher": "Microsoft Corporation",
+      "install_date": "2025-12-16"
+    },
+    {
+      "name": "Microsoft Visual C++ 2022 X86 Additional Runtime - 14.44.35211",
+      "version": "14.44.35211",
+      "publisher": "Microsoft Corporation",
+      "install_date": "2026-02-02"
+    },
+    {
+      "name": "Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.44.35211",
+      "version": "14.44.35211",
+      "publisher": "Microsoft Corporation",
+      "install_date": "2026-02-02"
+    },
+    {
+      "name": "Microsoft Visual C++ v14 Redistributable (x64) - 14.50.35719",
+      "version": "14.50.35719.0",
+      "publisher": "Microsoft Corporation",
+      "install_date": "Not Available"
+    },
+    {
+      "name": "Microsoft Visual Studio Code (User)",
+      "version": "1.127.0",
+      "publisher": "Microsoft Corporation",
+      "install_date": "2026-07-09"
+    },
+    {
+      "name": "Microsoft Windows Desktop Runtime - 6.0.27 (x86)",
+      "version": "48.108.8836",
+      "publisher": "Microsoft Corporation",
+      "install_date": "2026-02-18"
+    },
+    {
+      "name": "Microsoft Windows Desktop Runtime - 6.0.27 (x86)",
+      "version": "6.0.27.33320",
+      "publisher": "Microsoft Corporation",
+      "install_date": "Not Available"
+    },
+    {
+      "name": "NAPS2",
+      "version": "8.2.1",
+      "publisher": "NAPS2 Software",
+      "install_date": "2026-02-20"
+    },
+    {
+      "name": "Office 16 Click-to-Run Extensibility Component",
+      "version": "16.0.20131.20112",
+      "publisher": "Microsoft Corporation",
+      "install_date": "2026-07-09"
+    },
+    {
+      "name": "Office 16 Click-to-Run Localization Component",
+      "version": "16.0.20131.20068",
+      "publisher": "Microsoft Corporation",
+      "install_date": "2026-06-30"
+    },
+    {
+      "name": "Proton VPN",
+      "version": "4.4.1",
+      "publisher": "Proton AG",
+      "install_date": "2026-07-08"
+    },
+    {
+      "name": "UltraViewer version 6.6.124",
+      "version": "6.6.124",
+      "publisher": "DucFabulous",
+      "install_date": "2026-04-23"
+    },
+    {
+      "name": "WinRAR 7.20 (64-bit)",
+      "version": "7.20.0",
+      "publisher": "win.rar GmbH",
+      "install_date": "Not Available"
+    },
+    {
+      "name": "Wise Program Uninstaller",
+      "version": "3.2.8",
+      "publisher": "Lespeed Technology Co., Ltd.",
+      "install_date": "2026-04-01"
+    },
+    {
+      "name": "Zoom Workplace",
+      "version": "7.0.5 (38856)",
+      "publisher": "Zoom Communications, Inc.",
+      "install_date": "Not Available"
+    }
+  ],
+  "timestamps": {
+    "last_sync": "2026-07-09 19:54:36",
+    "online_status": "Local Scan Complete"
+  },
+  "notes": {
+    "cpu_frequency": "CPU Frequency MHz uses Win32_Processor MaxClockSpeed.",
+    "future_statuses": "Backend-derived statuses Online, Recently Online, and Offline will be implemented later.",
+    "privacy": "This scanner does not collect passwords, browser history, cookies, saved credentials, documents, email contents, messages, photos, or unrelated personal files."
+  }
+}

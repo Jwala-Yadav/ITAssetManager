@@ -1,0 +1,18 @@
+2026-07-09 19:05:53,071 ERROR asset_agent: PowerShell command failed: Get-CimInstance : Access denied 
+At line:1 char:1
++ Get-CimInstance Win32_Processor | Select-Object -First 1 Name,Manufac ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (root\cimv2:Win32_Processor:String) [Get-CimInstance], CimException
+    + FullyQualifiedErrorId : HRESULT 0x80041003,Microsoft.Management.Infrastructure.CimCmdlets.GetCimInstanceCommand
+2026-07-09 19:07:30,310 ERROR asset_agent: PowerShell command failed: At line:12 char:2
++  | ConvertTo-Json -Depth 8 -Compress
++  ~
+An empty pipe element is not allowed.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : EmptyPipeElement
+2026-07-09 19:37:44,880 INFO asset_agent: Starting IT asset scan
+2026-07-09 19:38:18,501 INFO asset_agent: Scan complete. Flat fields: Asset Type, Name, Contact, Email, Department, Manufacturer, Model, Serial Number, Device UUID, Device ID, CPU, CPU Manufacturer, CPU Cores, CPU Threads, CPU Frequency MHz, RAM GB, Available RAM GB, Used RAM GB, Storage, GPU, GPU Memory MB, Wi-Fi MAC, LAN MAC, IP Address, Hostname, Windows Edition, Windows Version, Build Number, Android Version, Install Date, System Type, BIOS Vendor, BIOS Version, BIOS Release Date, Motherboard Serial Number, Battery Percentage, Battery Health, Charging Status, Resolution, Number of Displays, Windows Defender Status, Firewall Status, Installed Software Count, Installed Software, Last Boot, Last Sync, Online Status, Raw JSON
+2026-07-09 19:44:41,867 INFO asset_agent: Starting IT asset scan
+2026-07-09 19:44:53,099 INFO asset_agent: Scan complete. Flat fields: Asset Type, Name, Contact, Email, Department, Manufacturer, Model, Serial Number, Device UUID, Device ID, CPU, CPU Manufacturer, CPU Cores, CPU Threads, CPU Frequency MHz, RAM GB, Available RAM GB, Used RAM GB, Storage, GPU, GPU Memory MB, Wi-Fi MAC, LAN MAC, IP Address, Hostname, Windows Edition, Windows Version, Build Number, Android Version, Install Date, System Type, BIOS Vendor, BIOS Version, BIOS Release Date, Motherboard Serial Number, Battery Percentage, Battery Health, Charging Status, Resolution, Number of Displays, Windows Defender Status, Firewall Status, Installed Software Count, Installed Software, Last Boot, Last Sync, Online Status, Raw JSON
+2026-07-09 19:54:24,879 INFO asset_agent: Starting IT asset scan
+2026-07-09 19:54:36,171 INFO asset_agent: Scan complete. Flat fields: Asset Type, Name, Contact, Email, Department, Manufacturer, Model, Serial Number, Device UUID, Device ID, CPU, CPU Manufacturer, CPU Cores, CPU Threads, CPU Frequency MHz, RAM GB, Available RAM GB, Used RAM GB, Storage, GPU, GPU Memory MB, Wi-Fi MAC, LAN MAC, IP Address, Hostname, Windows Edition, Windows Version, Build Number, Android Version, Install Date, System Type, BIOS Vendor, BIOS Version, BIOS Release Date, Motherboard Serial Number, Battery Percentage, Battery Health, Charging Status, Resolution, Number of Displays, Windows Defender Status, Firewall Status, Installed Software Count, Installed Software, Last Boot, Last Sync, Online Status, Raw JSON
